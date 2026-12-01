@@ -102,12 +102,6 @@ SimJesse is static web content: no backend, no package dependencies, no analytic
 
 The original **SimJesse! 1.0** was © 1993 Mark Hayes (ccmlh@it.bu.edu), distributed as freeware with "Please distribute!" language and dedicated to Captain Crunch, the Multicultural Caffeinated Cockatiel. This re-creation is a preservation tribute to Jesse Jackson's oratory and the creativity of the original Mac freeware scene.
 
-## Share it
-
-Useful search phrases: **SimJesse web recreation**, **1993 Mac app preservation**, **classic Mac resource fork reverse engineering**, **MACE 3:1 audio decoding**, **browser-based vintage Mac app recreation**, **Jesse Jackson speech generator**.
-
-If this kind of web preservation is your thing, try the live demo, star the repo, and share it with people interested in classic Mac software, audio archaeology, creative coding, or small weird web toys.
-
 ## License
 
-This re-creation is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+AGPL-3.0. See [LICENSE](LICENSE).
